@@ -1,0 +1,73 @@
+.container {
+  display: flex;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  gap: 40px;
+  align-items: center;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1;
+}
+
+.top_btn {
+  display: flex;
+  gap: 32px;
+}
+
+.contact_form form {
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  margin-top: 8px;
+}
+
+.form_control {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  position: relative;
+}
+
+.form_control label {
+  font-size: 12px;
+  font-weight: 600;
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background-color: white;
+  padding: 0 8px;
+  color: #333;
+}
+
+.form_control input,
+.form_control textarea {
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form_control textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form_control input:focus,
+.form_control textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.contact_image {
+  flex: 1;
+  min-height: 400px;
+  background: url('/images/Service 24_7-pana 1.png') no-repeat center;
+  background-size: contain;
+}
